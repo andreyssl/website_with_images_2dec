@@ -42,15 +42,15 @@ h2 {
 .card h3 {
   opacity: 0;
   position: absolute;
-  color: rgb(101, 92, 179);
-  left: 0px;
+  color: rgb(235, 235, 236);
+  left: 5px;
 }
 
 .card span {
   opacity: 1;
   position: absolute;
-  color: rgb(219, 117, 117);
-  left: 0px;
+  color: rgb(255, 255, 255);
+  left: 5px;
 }
 
 .card h3 {

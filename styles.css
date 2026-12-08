@@ -38,6 +38,7 @@ h2 {
   height: 160px;
   object-fit: cover;
   transition: filter 500ms ease;
+  filter: blur(1px);
 }
 
 .card h3 {
@@ -56,16 +57,23 @@ h2 {
 
 .card h3 {
   bottom: 20px;
+  padding: 4px 7px;
 }
 
 .card span {
   bottom: 5px;
+  padding: 4px 7px;
 }
 
 .card:hover,
 .card:focus-within {
   scale: 1.4;
   z-index: 1;
+}
+
+.card:hover img,
+.card:focus-within img {
+  filter: blur(0);
 }
 
 .card:hover h3,

@@ -65,6 +65,7 @@ h2 {
 .card:focus-within {
   scale: 1.4;
   z-index: 1;
+  filter: blur(1px);
 }
 
 .card:hover h3,

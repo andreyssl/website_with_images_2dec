@@ -45,3 +45,13 @@ const images = [
     tag: "Architecture",
   },
 ];
+
+document.querySelector(".all_images").innerHTML=`
+    <article class="card">
+        <a href="${images[0].src}">
+            <img src="${images[0].src}" alt="${images[0].alt}">
+        </a>
+        <h3>${images[0].title}</h3>
+        <span>${images[0].tag}</span>
+    </article>
+`;

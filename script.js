@@ -46,12 +46,12 @@ const images = [
   },
 ];
 
-document.querySelector(".all_images").innerHTML=`
+document.querySelector(".all_images").innerHTML = `
     <article class="card">
-        <a href="${images[0].src}">
-            <img src="${images[0].src}" alt="${images[0].alt}">
+        <a href="${images[1].src}">
+            <img src="${images[1].src}" alt="${images[1].alt}">
         </a>
-        <h3>${images[0].title}</h3>
-        <span>${images[0].tag}</span>
+        <h3>${images[1].title}</h3>
+        <span>${images[1].tag}</span>
     </article>
 `;

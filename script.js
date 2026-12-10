@@ -1,7 +1,3 @@
-document.querySelector("h1").textContent = "Beatiful pictures";
-document.querySelector("h2").textContent = "...";
-document.querySelector("p").textContent = "Thank you for visiting my website";
-
 const images = [
   {
     src: "images/1.jpg",
@@ -18,7 +14,7 @@ const images = [
   },
 
   {
-    src: "images/3.jpeg",
+    src: "images/3.jpg",
     title: "Purple Sunset",
     alt: "Purple sunset over the sea",
     tag: "Ocean",
@@ -46,12 +42,16 @@ const images = [
   },
 ];
 
-document.querySelector(".all_images").innerHTML = `
+const imageContainer = document.querySelector(".all_images");
+
+images.forEach(function (image) {
+  imageContainer.innerHTML += `
     <article class="card">
-        <a href="${images[1].src}">
-            <img src="${images[1].src}" alt="${images[1].alt}">
-        </a>
-        <h3>${images[1].title}</h3>
-        <span>${images[1].tag}</span>
+      <a href="${image.src}">
+        <img src="${image.src}" alt="${image.alt}">
+      </a>
+      <h3>${image.title}</h3>
+      <span>${image.tag}</span>
     </article>
-`;
+  `;
+});

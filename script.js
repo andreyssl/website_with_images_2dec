@@ -47,8 +47,7 @@ const imageContainer = document.querySelector(".all_images");
 images.forEach(function (image) {
   imageContainer.innerHTML += `
     <article class="card">
-      <a href="${image.src}">
-        <img src="${image.src}" alt="${image.alt}">
+      <img src="${image.src}" alt="${image.alt}">
       </a>
       <h3>${image.title}</h3>
       <span>${image.tag}</span>
@@ -58,6 +57,8 @@ images.forEach(function (image) {
 
 const firstArt = document.querySelector("article");
 
-firstArt.addEventListener("click", (event) => {
-  console.log(event.target);
+document.querySelectorAll("article").forEach((article) => {
+  article.addEventListener("click", (event) => {
+    console.log(event.target);
+  });
 });

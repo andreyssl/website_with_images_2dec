@@ -55,3 +55,9 @@ images.forEach(function (image) {
     </article>
   `;
 });
+
+const firstArt = document.querySelector("article");
+
+firstArt.addEventListener("click", (event) => {
+  console.log(event.target);
+});

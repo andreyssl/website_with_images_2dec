@@ -62,3 +62,17 @@ document.querySelectorAll("article").forEach((article) => {
     console.log(event.target);
   });
 });
+
+const collectionOfImages = document.querySelectorAll("article");
+const modal = document.querySelector(".modal");
+const modalImage = modal.querySelector(".modal-container img");
+
+collectionOfImages.forEach((element) => {
+  element.addEventListener("click", () => {
+    const selectedImage = element.querySelector("img");
+
+    modalImage.src = selectedImage.src;
+    modalImage.alt = selectedImage.alt;
+    modal.hidden = false;
+  });
+});
